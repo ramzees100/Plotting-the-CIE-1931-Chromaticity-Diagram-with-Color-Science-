@@ -1,0 +1,20 @@
+Plotting the CIE 1931 Chromaticity Diagram with Color Science 
+
+
+#CIE 1931 Chromaticity Diagram
+#Requires:
+    #pip install colour-science matplotlib
+import colour
+import matplotlib.pyplot as plt
+
+# Create the standard CIE 1931 xy chromaticity diagram 
+
+colour.plotting.plot_chromaticity_diagram_CIE1931(standalone=False)
+#Customize the plot
+plt.title("CIE 1931 Chromaticity Diagram", fontsize=16)
+plt.xlabel("x Chromaticity Coordinate", fontsize=12)
+plt.ylabel("y Chromaticity Coordinate", fontsize=12)
+plt.grid(True)
+
+# Display the figure
+plt.show()
